@@ -201,7 +201,7 @@ $$L = \exp(-|w(z)|)$$
 
 Итоговое изображение:
 
-![Визуализация функции $$w(z) = \frac{z^3 - i}{z}$$ методом domain coloring](https://raw.githubusercontent.com/Ranatar/Synthesises-of-concepts/refs/heads/main/various/complex_function_trinity.png)
+![Визуализация функции $$w(z) = \frac{z^3 - i}{z}$$ методом domain coloring](complex_function_trinity.png)
 
 Свойства:
 - При |w| = 0 (нули): L = 1 — **максимальная яркость** (белый свет)

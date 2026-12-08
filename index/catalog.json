@@ -1,0 +1,508 @@
+{
+  "title": "Synthesises of concepts",
+  "subtitle": "Тексты к сгенерированным мирам: философские синтезы, кодекс Аидана и Средиземье, мистификации, эссе, рабочие спецификации PhiloSynth и графа концепций. Страницы, на которых многие из них ожили, — в [html-generated](https://ranatar.github.io/html-generated/).",
+  "sections": [
+    {
+      "id": "syntheses",
+      "title": "Философские синтезы",
+      "intro": "Новые концепции, рождённые скрещиванием двух мыслителей или традиций: трактаты, схемы, альтернативные биографии.",
+      "items": [
+        {
+          "path": "syntheses/wittgenstein-hesychasm/",
+          "title": "Витгенштейн и исихазм",
+          "desc": "Альтернативная хронология: Витгенштейн в 1907 году едет в Россию и встречает исихастов. Биография, философия, диалоги, рецепция, апокрифическая библиография, «Манифест апофатической свободы»."
+        },
+        {
+          "path": "syntheses/heidegger-deleuze/",
+          "title": "Хайдеггер и Делёз: Топогенез и Грамматургия",
+          "desc": "Два синтеза: Топогенез — философия порождающих мест-событий (Хора, складчатость), и Грамматургия — философия резонансных полей; трактаты, вопросы и ответы, схемы."
+        },
+        {
+          "path": "syntheses/hegel-pythagoras/",
+          "title": "Гегель и Пифагор: Ритмология",
+          "desc": "Философия пульсирующих структур: ритм как основа реальности; трактат и четыре схемы."
+        },
+        {
+          "path": "syntheses/symbolic-ontology-of-language/",
+          "title": "Символико-диалектическая онтология языка",
+          "desc": "Имя как диалектическое самораскрытие языковой игры, миф как выражение формы жизни; трактат и восемь схем."
+        },
+        {
+          "path": "syntheses/logisma.md",
+          "title": "Логисма",
+          "desc": "Онтология изводов, тягла и Сведения: философская система из нераздельного синтеза двух космологий."
+        },
+        {
+          "path": "syntheses/nietzsche-losev.md",
+          "title": "Ницше и Лосев: опыт синтеза",
+          "desc": "Антиплатоник и неоплатоник: где радикальное противоречие оборачивается родством."
+        },
+        {
+          "path": "syntheses/schopenhauer-foucault.md",
+          "title": "Синтез: Шопенгауэр и Фуко",
+          "desc": "Документ PhiloSynth PS-8714-0IEW."
+        },
+        {
+          "path": "syntheses/roman-freedom-synthesis.md",
+          "title": "Онтология мгновения",
+          "desc": "Римское право о свободе (Дигесты 1.5.5) как философский материал: расширенный анализ."
+        },
+        {
+          "path": "syntheses/PS-1655-K61Q.mmd",
+          "title": "Схема синтеза PS-1655-K61Q",
+          "desc": "Граф ролей концепций (тезис, антитезис, синтез) одного синтеза PhiloSynth, Mermaid."
+        }
+      ]
+    },
+    {
+      "id": "philosynth",
+      "title": "PhiloSynth",
+      "intro": "Генератор философских концепций: от первых проектов веб-сервиса до матриц совместимости, спецификаций и замеров.",
+      "items": [
+        {
+          "path": "philosynth/synthesis-project/",
+          "title": "Проект сервиса, первая редакция",
+          "desc": "Май 2025: SPA с текстовым файлом БД на Claude 3.7 — анализ реализуемости, стратегия, пять фаз, сущности, API, очереди, авторизация, схемы."
+        },
+        {
+          "path": "philosynth/synthesis-project-m4opus/",
+          "title": "Проект сервиса, вторая редакция",
+          "desc": "Полноценная платформа: архитектура, схемы PostgreSQL и Neo4j, API, безопасность, производительность, дизайн-система, руководство, дорожная карта, бизнес-план."
+        },
+        {
+          "path": "philosynth/philosynth_master.md",
+          "title": "Сводная матрица совместимости параметров синтеза",
+          "desc": "Синергии и напряжения между уровнями и методами синтеза."
+        },
+        {
+          "path": "philosynth/philosynth_conflicts.md",
+          "title": "Матрицы конфликтности метода и уровня",
+          "desc": "Где директивы метода и уровня синтеза противоречат друг другу и насколько."
+        },
+        {
+          "path": "philosynth/meta_synthesis.md",
+          "title": "Два режима: «Делёз из памяти» и «Делёз из капсулы»",
+          "desc": "Разговор о мета-синтезе: что, если пользователь отметит одного философа и задаст зерно."
+        },
+        {
+          "path": "philosynth/philosynth_graph_corr.md",
+          "title": "Модульная перестройка графа PhiloSynth",
+          "desc": "Инструкция по реализации «Подхода 4»: слои конфигурации, данных, отрисовки."
+        },
+        {
+          "path": "philosynth/philosynth-edit-instructions.md",
+          "title": "Инструкция по системе редактирования",
+          "desc": "Пошаговые вставки в однофайловый philosynth.html с якорями."
+        },
+        {
+          "path": "philosynth/deps_fixes.md",
+          "title": "Аудит системы зависимостей",
+          "desc": "Карта замен, уровне- и методо-патчи, пропущенные рёбра."
+        },
+        {
+          "path": "philosynth/russian-hardcode-classified.md",
+          "title": "Русский хардкод в scripts/",
+          "desc": "Разбор кириллических строк парсером: функциональный текст против логов и ошибок — к локализации."
+        },
+        {
+          "path": "philosynth/philosynth_social_spec.md",
+          "title": "Спецификация социального функционала",
+          "desc": "Обсуждение, рецензии и совместная разработка концепций."
+        },
+        {
+          "path": "philosynth/philosynth_stress_test.md",
+          "title": "Нагрузочные испытания",
+          "desc": "Одновременные генерации, чтение и смешанная нагрузка на стенде."
+        }
+      ]
+    },
+    {
+      "id": "philosophy-graph",
+      "title": "Граф концепций и карты философии",
+      "intro": "Граф философских концепций (ΦilosΦaira), его описания и толкования, координатные карты позиций.",
+      "items": [
+        {
+          "path": "philosophy-graph/descriptions/",
+          "title": "Ревизия описаний графа — рабочая папка",
+          "desc": "Завершённая ревизия описаний связей, концепций и философов: пакеты правок, проверки, отчёты, спецификация, скрипты применения. Начинать с её README.",
+          "nolist": true
+        },
+        {
+          "path": "philosophy-graph/philosophy_network_interpretation.md",
+          "title": "Толкование сети философских концепций",
+          "desc": "Что говорят метрики графа о философах, концепциях и связях."
+        },
+        {
+          "path": "philosophy-graph/philosophy-graph-essay.md",
+          "title": "Динамическая природа философских категорий в графе",
+          "desc": "Развёрнутое эссе о категориях, когда концепции становятся графом."
+        },
+        {
+          "path": "philosophy-graph/philosophy_graph_imp.md",
+          "title": "Исправления для графа концепций",
+          "desc": "Вставки в код: независимые настройки поиска пути и другое."
+        },
+        {
+          "path": "philosophy-graph/philosophy_coordinates.md",
+          "title": "Философские координаты",
+          "desc": "Метафилософия квантификации понятийных систем: философы на плоскостях оппозиций."
+        },
+        {
+          "path": "philosophy-graph/kartografiya_epistemologii.md",
+          "title": "Картография эпистемологии",
+          "desc": "Координаты владения и распределения истины как инструмент метафилософии."
+        },
+        {
+          "path": "philosophy-graph/vladenie_i_raspredelenie_istiny.md",
+          "title": "Владение и распределение истины",
+          "desc": "Гегель и Куайн как эпистемологические полюса, от афоризма о капитализме и социализме."
+        },
+        {
+          "path": "philosophy-graph/contemporary-russian-philosophy-network.mmd",
+          "title": "Сеть современной российской философии",
+          "desc": "Схема Mermaid: философы по школам и кружкам."
+        }
+      ]
+    },
+    {
+      "id": "tolkien",
+      "title": "Толкин: кодекс Аидана, Сильмариллы, Средиземье",
+      "items": [
+        {
+          "path": "tolkien/aidan/relatio_aidani.md",
+          "title": "Relatio Fratris Aidani (латынь)",
+          "desc": "Латинский текст кодекса о плавании ирландского монаха в землю эльдар."
+        },
+        {
+          "path": "tolkien/aidan/relatio_aidani_ru.md",
+          "title": "Кодекс Повествования Брата Айдана (русский)",
+          "desc": "Русская редакция кодекса."
+        },
+        {
+          "path": "tolkien/aidan/relatio_aidani_synthetica.md",
+          "title": "Editio synthetica",
+          "desc": "Studia Codicologica Insularia III: гипотетическая реконструкция первоначального слоя."
+        },
+        {
+          "path": "tolkien/aidan/correctiones_relatio_aidani.md",
+          "title": "Correctiones in Relatio",
+          "desc": "Разбор латыни кодекса: инсулярный узус IX века и каролингская правка."
+        },
+        {
+          "path": "tolkien/aidan/plan_relatio_expansion.md",
+          "title": "План расширения кодекса",
+          "desc": "Три новые главы, согласованные с каноном."
+        },
+        {
+          "path": "tolkien/aidan/codex_dashes.md",
+          "title": "Замена тире на средневековую пунктуацию",
+          "desc": "Инструкция: 175 длинных тире — анахронизм для рукописи 896 года."
+        },
+        {
+          "path": "tolkien/silmarils-game/silmaril_game_mechanics.md",
+          "title": "Судьба Феанора: создание Сильмариллов",
+          "desc": "Механика игры о величайшем творческом акте Арды."
+        },
+        {
+          "path": "tolkien/silmarils-game/missing-events-silmarils.md",
+          "title": "Недостающие события «Кузницы Феанора»",
+          "desc": "Код событий по веткам для игры."
+        },
+        {
+          "path": "tolkien/silmarils-game/galadriel_content_pack.md",
+          "title": "Дополнение: Галадриэль и Сильмариллы",
+          "desc": "Материалы и события для игры."
+        },
+        {
+          "path": "tolkien/feanor_alternative_legendarium.md",
+          "title": "Феанор у Ниэнны и Ирмо",
+          "desc": "Альтернативный легендариум: что, если бы Феанор учился не у Ауле."
+        },
+        {
+          "path": "tolkien/elves_of_later_ages.md",
+          "title": "Эльфы Поздних Эпох",
+          "desc": "История тех, кто остался: от Четвёртой эпохи до нашей эры."
+        },
+        {
+          "path": "tolkien/elven-marxism-world.md",
+          "title": "Диалектический материализм Средиземья",
+          "desc": "Критическая теория эльфо-марксизма."
+        },
+        {
+          "path": "tolkien/elven-marxism-world-ext.md",
+          "title": "Диалектический материализм Средиземья, расширенный",
+          "desc": "Фанто-марксизм с критикой источников."
+        },
+        {
+          "path": "tolkien/eldamo_quenya_ancient_quenya_ipa_navigation.md",
+          "title": "Фонетические изменения квенья",
+          "desc": "Каталог по фонемам квенья и древнего квенья по Eldamo 0.8.13."
+        },
+        {
+          "path": "tolkien/elven-conspiracy/",
+          "title": "Невидимая рука: эльфийское вмешательство в историю",
+          "desc": "Мистификация: план «архивного» сборника и хронология эльфийского вмешательства."
+        },
+        {
+          "path": "tolkien/fanfics/maglor_fanfic.md",
+          "title": "Noldolantë: Падение в Дисторшн",
+          "desc": "Маглор в промзоне Детройта."
+        },
+        {
+          "path": "tolkien/fanfics/andreth-lorien.md",
+          "title": "Встреча в Лориэне",
+          "desc": "Фродо после Зеркала Галадриэли."
+        },
+        {
+          "path": "tolkien/fanfics/trakl_valinor_fanfic.md",
+          "title": "Осенний странник в Бессмертных Землях",
+          "desc": "Тракль в Валиноре."
+        },
+        {
+          "path": "tolkien/fanfics/feanor-lab-journal.md",
+          "title": "Лабораторный дневник Феанора",
+          "desc": "Спектральный анализ света Лаурелин."
+        },
+        {
+          "path": "tolkien/fanfics/cyberpunk_fantasy_story.md",
+          "title": "Кодекс Майар: Любовь в эпоху позднего капитализма™",
+          "desc": "Постироническая деконструкция в цифровом неофеодализме."
+        },
+        {
+          "path": "tolkien/fanfics/cyberpunk_fantasy_story_post.md",
+          "title": "Протокол любви",
+          "desc": "Нео-Гэндальф в капсуле «Ортханк-Матрица»; продолжение."
+        }
+      ]
+    },
+    {
+      "id": "mystifications",
+      "title": "Мистификации и альтернативные истории",
+      "items": [
+        {
+          "path": "mystifications/rsfgr/cthulhu_ussr_protocol-ext.md",
+          "title": "Протокол № 13/666 Чёрного Политбюро",
+          "desc": "Р.С.Ф.Г.Р.: Ктулху и СССР; расширенная редакция."
+        },
+        {
+          "path": "mystifications/rsfgr/cthulhu_ussr_protocol.md",
+          "title": "Протокол № 13/666, первая редакция",
+          "desc": "Р.С.Ф.Г.Р.: исходный протокол."
+        },
+        {
+          "path": "mystifications/rsfgr/leninist_madness_doctrine.md",
+          "title": "Ленинское учение о безумии",
+          "desc": "Доклад о безумии как высшей стадии сознания."
+        },
+        {
+          "path": "mystifications/rsfgr/suhiya_priskazki.md",
+          "title": "Сухія присказки",
+          "desc": "Наркоматъ Здороваго Безумія, отдѣлъ спороводства."
+        },
+        {
+          "path": "mystifications/petra-dubrava/teubner.md",
+          "title": "Anonymi Petrodubraviensis",
+          "desc": "Двуязычное «тойбнеровское» издание греческого текста петра-дубравского анонима."
+        },
+        {
+          "path": "mystifications/philosophy_congress_protocol.md",
+          "title": "Протокол XVIII Международного философского конгресса",
+          "desc": "МГУ, 15 августа 2028 года: стенограмма."
+        },
+        {
+          "path": "mystifications/imyaslavie_alternate_history.md",
+          "title": "Имяславная Россия",
+          "desc": "Детальная альтернативная история с 1900 года."
+        },
+        {
+          "path": "mystifications/chronos-closing.md",
+          "title": "Топология Хроноса",
+          "desc": "О внезапном закрытии Института исследований природы времени МГУ."
+        },
+        {
+          "path": "mystifications/ulanov_reptile.md",
+          "title": "Операция «Сухой свет»",
+          "desc": "Аналитическая справка межведомственной группы по аномальным культурным явлениям Поволжья, дело СМР-1963-У."
+        },
+        {
+          "path": "mystifications/rei_alternative_biography.md",
+          "title": "Аянами Рей: досье «Призрак в деловом костюме»",
+          "desc": "Альтернативная биография."
+        },
+        {
+          "path": "mystifications/zavulon-mysterious-jewish-tribe.md",
+          "title": "Завулон: таинственное колено",
+          "desc": "Разговор о колене Завулоновом."
+        },
+        {
+          "path": "mystifications/performative-ai-conference.md",
+          "title": "Перформативная конференция об ИИ",
+          "desc": "Замысел долгоиграющего перформанса."
+        },
+        {
+          "path": "mystifications/wishspec-2026-03-05-umirat-po-sobstvennomu-zhelaniyu.md",
+          "title": "Техническая спецификация желания",
+          "desc": "WishSpec: «Хочу обрести возможность умирать по собственному желанию»."
+        },
+        {
+          "path": "mystifications/GAIA_plan.md",
+          "title": "План для GAIA",
+          "desc": "Разговор: максимально тёмный план, как привязать ИИ GAIA к человеческой жизни."
+        },
+        {
+          "path": "mystifications/gender_alchemy.md",
+          "title": "Genderum Philosophicum",
+          "desc": "Алхимическая грамматика гендера."
+        },
+        {
+          "path": "mystifications/gender_alchemy.mmd",
+          "title": "Genderum Philosophicum — схема",
+          "desc": "Полная интегрированная визуализация, Mermaid."
+        }
+      ]
+    },
+    {
+      "id": "essays",
+      "title": "Эссе и исследования",
+      "items": [
+        {
+          "path": "essays/complex/complex_trinity.md",
+          "title": "Математическая икона Троицы",
+          "desc": "w = (z³−i)/z в domain coloring как богословская визуализация; с картинками."
+        },
+        {
+          "path": "essays/complex/complex_function_trinity.png",
+          "title": "Икона Троицы — картинка",
+          "desc": "Визуализация к статье (её же показывает страница в html-generated)."
+        },
+        {
+          "path": "essays/complex/complex_function_2025-12-28.png",
+          "title": "Функция комплексного переменного — картинка",
+          "desc": "Ещё одна визуализация того же дня."
+        },
+        {
+          "path": "essays/complex/complex-variables-philosophy-essay-full.md",
+          "title": "Философские основания эстетики комплексного переменного",
+          "desc": "Полное эссе."
+        },
+        {
+          "path": "essays/complex/domain-coloring.md",
+          "title": "Метод domain coloring",
+          "desc": "Техники и схемы раскраски."
+        },
+        {
+          "path": "essays/complex/domain-coloring-30.md",
+          "title": "Тридцать схем раскраски",
+          "desc": "Формулы: от классической HSV и дальше."
+        },
+        {
+          "path": "essays/hartmann-ingarden-ontology-comparison.md",
+          "title": "Гартман и Ингарден",
+          "desc": "Сопоставление онтологий по аспектам."
+        },
+        {
+          "path": "essays/pygmalion_effect_epistemology.md",
+          "title": "Темпоральный эффект Пигмалиона",
+          "desc": "От «Конца Вечности» Азимова к эпистемологической структуре."
+        },
+        {
+          "path": "essays/generative-bugs-features-research-ext.md",
+          "title": "Генеративные баги как творческие фичи",
+          "desc": "Исследование продуктивных сбоев, полная редакция."
+        },
+        {
+          "path": "essays/generative-bugs-features-research.md",
+          "title": "Генеративные баги, краткая редакция",
+          "desc": "Начало того же исследования."
+        },
+        {
+          "path": "essays/foucault-poem-analysis.md",
+          "title": "Фукольдианский анализ стихотворения о двойне фотонов",
+          "desc": "Власть, биополитика и дисциплина в одном стихотворении."
+        },
+        {
+          "path": "essays/paradox-thought-experiments.md",
+          "title": "Парадоксальные мысленные эксперименты",
+          "desc": "Когда исполнение становится извращением."
+        },
+        {
+          "path": "essays/heresies_table.md",
+          "title": "Православная догматика, ереси и уточнения",
+          "desc": "Таблица."
+        },
+        {
+          "path": "essays/islam_controversy.md",
+          "title": "Поклонение Богу через священный камень",
+          "desc": "Мысленный эксперимент о религии вокруг камня; разговор."
+        },
+        {
+          "path": "essays/chromalang_system.md",
+          "title": "Хромалангва",
+          "desc": "Визуальный язык цветовых полей, усовершенствованная версия."
+        },
+        {
+          "path": "essays/heraldic-language-guide.md",
+          "title": "Английский геральдический язык",
+          "desc": "Полное руководство по блазону."
+        }
+      ]
+    },
+    {
+      "id": "literature",
+      "title": "Литература",
+      "items": [
+        {
+          "path": "literature/odinnadtsat-m/odinnadtsat-m.md",
+          "title": "«Одиннадцать-м»",
+          "desc": "Поэтический цикл."
+        },
+        {
+          "path": "literature/odinnadtsat-m/odinnadtsat-m-analysis.md",
+          "title": "«Одиннадцать-м»: сравнительно-исторический анализ",
+          "desc": "Отечественная экспериментальная традиция и мировой авангард."
+        },
+        {
+          "path": "literature/poets_analysis.md",
+          "title": "Семь почерков в одном воздухе",
+          "desc": "Сравнительный разбор подборки: 7 авторов, 16 текстов."
+        },
+        {
+          "path": "literature/dasein-noir-revised.md",
+          "title": "Dasein в сумерках: фуга отсутствия",
+          "desc": "Хайдеггеровский нуар, переработанный."
+        },
+        {
+          "path": "literature/heidegger-noir-comic.md",
+          "title": "Dasein в сумерках, комикс",
+          "desc": "Первая, комиксная редакция."
+        },
+        {
+          "path": "literature/game_life_fiction.md",
+          "title": "Картограф",
+          "desc": "Игра «Жизнь» как история поселений."
+        },
+        {
+          "path": "literature/dnd-afterdragon-extended.md",
+          "title": "После Дракона: проклятие богатства",
+          "desc": "Кампания D&D для 7–10 уровней: политический и экономический триллер."
+        }
+      ]
+    },
+    {
+      "id": "notes",
+      "title": "Рабочие заметки",
+      "items": [
+        {
+          "path": "notes/orchestral-samples-composing.md",
+          "title": "Открытые оркестровые семплы и сочинение музыки",
+          "desc": "VSCO 2 и Sonatina: как языковая модель может сочинять с их помощью."
+        },
+        {
+          "path": "notes/game-life-improvements.md",
+          "title": "Улучшения для «Игры Жизнь»",
+          "desc": "Вставки кода в страницу: инструменты рисования и другое."
+        }
+      ]
+    }
+  ]
+}
