@@ -981,4 +981,17 @@ $3a'^{2}/a^{2} - 3k/a^{2} + \Lambda = 8\pi \rho  \Rightarrow   a'^{2} = k + (8\p
 - H. D. Zeh, «Remarks on the compatibility of opposite arrows of time», 2003.
 - M. Kac, «Some remarks on the use of probability in classical statistical mechanics», *Bulletin de l'Académie Royale de Belgique*, 1956.
 - J. Hartle, S. Hawking, «Wave function of the Universe», *Physical Review D*, 1983.
+- E. Schrödinger, *What Is Life?*, 1944.
+- G. Bataille, *La Part maudite*, 1949.
+- Августин, «Исповедь», книга XI.
 - C. Wyman, P.-P. Sloan, P. Shirley, «Simple Analytic Approximations to the CIE XYZ Color Matching Functions», *Journal of Computer Graphics Techniques*, 2013.
+
+## Что читать дальше
+
+Эссе и прибор берут у Игана только физику. Сам мир прожит в романах — с ракетой-горой «Бесподобная», «световой недостаточностью», делением вместо рождения и посланиями из будущего:
+
+- *The Clockwork Rocket* (2011; по-русски — «Заводная ракета», 2017);
+- *The Eternal Flame* (2012);
+- *The Arrows of Time* (2013).
+
+Отрывки из всех трёх романов и полные физические заметки — на [странице трилогии у Игана](https://gregegan.net/ORTHOGONAL/ORTHOGONAL.html). По-русски о цикле — на [Фантлабе](https://fantlab.ru/work268319), там же [«Заводная ракета»](https://fantlab.ru/work268315). Прибор — [physics/orthogonal.html](https://ranatar.github.io/html-generated/physics/orthogonal.html).
